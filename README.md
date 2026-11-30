@@ -1,5 +1,9 @@
 # 별점 1점 경찰서 (One-Star Precinct)
 
+> [!NOTE]
+> 이 저장소는 포트폴리오용 **복사본**입니다. 실제 개발이 진행되는 원본 저장소는 아래 링크에 있습니다.
+> 👉 **[hyunjin0814/undercover-team4-project](https://github.com/hyunjin0814/undercover-team4-project)**
+
 > 치안이 무너진 사이버펑크 근미래 도시, 예산이 바닥난 "별점 1점짜리" 경찰서의 로봇 경찰이 되어
 > **수배서 한 장으로 시민 속 진범을 찾아** 제압하고 끌고 오는 **1인칭 협동 게임**.
 
